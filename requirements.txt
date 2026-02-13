@@ -1,0 +1,17 @@
+# Core Dependencies
+openai>=1.0.0              # For potential OpenAI API usage
+requests>=2.31.0           # HTTP client for OpenRouter API
+python-dotenv>=1.0.0       # Environment variable management
+
+# Data Processing
+numpy>=1.24                # Numerical computing
+pandas>=2.0.0              # Data manipulation (for notebook visualization)
+
+# NLP & Embeddings
+sentence-transformers>=2.2.2   # Local embeddings generation
+
+# PDF Processing
+pymupdf>=1.23.0            # PDF text extraction (PyMuPDF/fitz)
+
+# Vector Database
+chromadb>=0.4.0            # Vector storage and retrieval
